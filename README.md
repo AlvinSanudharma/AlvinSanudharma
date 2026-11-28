@@ -6,7 +6,7 @@
 
 - 📫 How to reach me **alvinsndhrma@gmail.com**
 
-- ⚡ Fun fact: **Really love with a cup of coffee**
+- ⚡ Fun fact: **Really love with a cup of tea**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/alvinsndhrm_) 
